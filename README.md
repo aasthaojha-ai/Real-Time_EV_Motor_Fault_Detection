@@ -59,8 +59,8 @@ To simulate a real-world SCADA (Supervisory Control and Data Acquisition) system
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/prashantgupta2109/EV_fault_detection_project.git
-cd EV_fault_detection_project
+git clone https://github.com/aasthaojha-ai/Real-Time_EV_Motor_Fault_Detection
+cd Real-Time_EV_Motor_Fault_Detection
 ```
 
 **2. Install Dependencies**
